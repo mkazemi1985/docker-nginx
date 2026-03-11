@@ -14,7 +14,7 @@ docker-nginx
     └── index.html
 ```
 
-##Files:
+## Files:
 
 Dockerfile: Uses the official nginx image and copies a custom HTML page into the default nginx web root.
 
